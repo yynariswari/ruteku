@@ -1,0 +1,5 @@
+Baik! Aku akan mulai dengan struktur dasar frontend menggunakan Next.js dan React.js sesuai kebutuhanmu. Aku akan buat:
+
+Halaman Utama (pages/index.js) – Menggunakan SSR untuk menampilkan form pencarian dan daftar rute.
+Halaman Detail Rute (pages/rute/[id].js) – Menggunakan SSR untuk menampilkan detail rute, jadwal, serta peta dengan gambar dummy (JPEG).
+Komponen Client-Side (components/Search.js, components/Map.js) – Untuk pencarian rute, estimasi waktu tempuh, dan peta interaktif.

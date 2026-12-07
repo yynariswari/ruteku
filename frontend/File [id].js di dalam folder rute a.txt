@@ -1,0 +1,26 @@
+File [id].js di dalam folder rute/ adalah Dynamic Route di Next.js.
+
+Kenapa pakai [id]?
+Tanda [id] berarti dinamis → Bisa menerima nilai apa saja sebagai parameter.
+Digunakan untuk menangani halaman detail berdasarkan id.
+Bagaimana cara kerjanya?
+Kalau ada file pages/rute/[id].js, maka:
+
+/rute/1 akan merender halaman dengan id = 1
+/rute/2 akan merender halaman dengan id = 2
+/rute/mrt-jakarta juga bisa, tergantung cara ambil datanya
+Contoh Penggunaan:
+Di dalam [id].js, kita bisa ambil id dari URL dengan useRouter():
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+import { useRouter } from 'next/router';
+
+export default function RuteDetail() {
+  const router = useRouter();
+  const { id } = router.query; // Ambil 'id' dari URL
+
+  return <h1>Detail Rute dengan ID: {id}</h1>;
+}
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Jadi, [id].js berguna untuk menampilkan detail rute berdasarkan ID yang ada di URL.
